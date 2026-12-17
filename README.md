@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4078c0,50:238636,100:161b22&height=200&section=header&text=Andr%C3%A9s%20Proa%C3%B1o&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20APIs%20%26%20Interfaces&descSize=16&descAlignY=58&animation=twinkling" width="100%"/>
+![Andrés Proaño — Full-Stack Developer](https://capsule-render.vercel.app/api?type=waving&color=0:4078c0,100:161b22&height=180&section=header&text=Andres%20Proano&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer&descSize=18&descAlignY=60&animation=twinkling)
 
 <br/>
 
@@ -10,13 +10,11 @@
 
 [![Email](https://img.shields.io/badge/Email-andrius12309@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrius12309@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andres--proano--anddev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andres-proano-anddev)
-[![Location](https://img.shields.io/badge/📍_Ecuador-Global_remote-6B7280?style=for-the-badge)](https://www.linkedin.com/in/andres-proano-anddev)
+[![Location](https://img.shields.io/badge/Ecuador-Global_remote-6B7280?style=for-the-badge)](https://www.linkedin.com/in/andres-proano-anddev)
 
 <br/>
 
 [![Stack](https://skillicons.dev/icons?i=nodejs,ts,nestjs,react,nextjs,mui,figma,go,java,spring,docker,aws,postgres,prisma,fastify&perline=7)](https://skillicons.dev)
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:21262d,100:21262d&height=0.5&animation=fadeIn" width="100%"/>
 
 </div>
 
@@ -209,7 +207,7 @@ Hablemos — suele haber una forma clara de ordenarlo.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4078c0,100:161b22&height=90&section=footer&text=Hecho+para+durar&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%"/>
+![Hecho para durar](https://capsule-render.vercel.app/api?type=waving&color=0:4078c0,100:161b22&height=90&section=footer&text=Hecho%20para%20durar&fontSize=22&fontColor=ffffff&animation=twinkling)
 
 *Menos deuda técnica. Más claridad. Un sistema que responde al negocio.*
 
@@ -406,7 +404,7 @@ Let's talk — there's usually a clear path to fix it.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:161b22&height=90&section=footer&text=Built+to+last&fontSize=22&fontColor=ffffff&animation=twinkling" width="100%"/>
+![Built to last](https://capsule-render.vercel.app/api?type=waving&color=0:238636,100:161b22&height=90&section=footer&text=Built%20to%20last&fontSize=22&fontColor=ffffff&animation=twinkling)
 
 *Less tech debt. More clarity. Software that serves the business.*
 
